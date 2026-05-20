@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>produtos.html</title>
+</head>
+<body>
+    <header>
+        <h1>TechZone</h1>
+        <p>Tecnologia para elevar sua experiência</p>
+    </header>
+    <nav>
+        <h2>Menu de navegação:</h2>
+        <a href="Página inicial"></a>
+        <a href="Produtos"></a>
+        <a href="Contato"></a>
+    </nav>
+    <section>
+        <article>
+            <h2>Notebook Gamer</h2>
+            <figure>
+                <img src="notebook.webp" alt="">
+                <figcaption>Notebook Gamer Nitro X</figcaption>
+            </figure>
+            <p>Processador: Intel Core i7</p>
+            <p>Memória RAM: 16GB</p>
+            <p>SSD: 512GB</p>
+            <p>Preço: R$ 5.499,90</p>
+        </article>
+    </section>
+    <section>
+        <article>
+            <h2>Teclado Mecâncico</h2>
+            <figure>
+                <img src="teclado mecanico.webp" alt="">
+                <figcaption>Thunder Mechanical RGB</figcaption>
+            </figure>
+            <p>Switch Blue</p>
+            <p>Iluminação RGB</p>
+            <p>Preço: R$ 349,90</p>
+        </article>
+    </section>
+    <section>
+        <article>
+            <h2>Headset Gamer</h2>
+            <figure>
+                <img src="fone.webp" alt="">
+                <figcaption>Headset UltraSound Pro</figcaption>
+            </figure>
+            <p>Som surround</p>
+            <p>Microfone integrado</p>
+            <p>Preço: R$ 279,90</p>
+        </article>
+    </section>
+    <footer>
+        <p>Nome da loja: TechZone</p>
+        <p>Endereço: Rua dos Marajas, nº 170, Bairro Alogoas, Paraná, CEP: 85-760.056</p>
+        <p>Ano: 2026</p>
+        <p>Link: Link do Google.</p>
+    </footer>
+</body>
+</html>
